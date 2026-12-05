@@ -1,0 +1,49 @@
+/* 结局 */
+body.ending{
+  --e-bg:#0f1215;--e-text:#e7e1d4;--e-accent:#c9a86a;--e-muted:#8b8f8b;
+  background:var(--e-bg);color:var(--e-text);min-height:100vh;
+  font-family:var(--sans);
+}
+body.e-close{--e-bg:#0e1114;--e-text:#e4e1d8;--e-accent:#9aa6ad;--e-muted:#7d888f}
+body.e-archive{--e-bg:#171310;--e-text:#e9e0cf;--e-accent:#c9a86a;--e-muted:#96876f}
+body.e-inherit{--e-bg:#10130f;--e-text:#e7e4d3;--e-accent:#a7b38a;--e-muted:#89927e}
+body.e-return{--e-bg:#eae2d0;--e-text:#1d1a15;--e-accent:#7a2b25;--e-muted:#746a59}
+
+.ending-wrap{
+  max-width:760px;margin:0 auto;padding:80px 32px 60px;position:relative;
+}
+.ending-char{
+  position:absolute;right:-10px;top:40px;font-family:var(--serif);
+  font-size:clamp(160px,30vw,280px);line-height:1;color:var(--e-accent);
+  opacity:.065;pointer-events:none;user-select:none;
+}
+.ending-kicker{font-family:var(--mono);font-size:10px;letter-spacing:.32em;color:var(--e-accent);margin-bottom:16px}
+.ending-wrap h1{
+  font-family:var(--serif);font-size:clamp(38px,7vw,64px);font-weight:400;
+  letter-spacing:.14em;line-height:1.25;margin-bottom:14px;
+}
+.ending-sub{font-size:12px;color:var(--e-muted);letter-spacing:.16em}
+.ending-rule{width:64px;height:1px;background:var(--e-accent);opacity:.5;margin:30px 0}
+.ending-text{font-size:15px;line-height:2.15;color:var(--e-text);max-width:620px}
+.ending-text p{margin:0 0 16px}
+.ending-text p:last-child{margin-bottom:0}
+.ending-stamp{display:flex;justify-content:flex-start;margin:30px 0 0}
+.ending-stamp .stamp{border-color:var(--e-accent);color:var(--e-accent);font-size:13px;padding:7px 11px}
+.ending-sig{
+  margin-top:34px;padding-top:16px;border-top:1px solid rgba(127,127,127,.25);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--e-muted);
+}
+.ending-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.ending-actions .btn{background:var(--e-accent);border-color:var(--e-accent);color:var(--e-bg)}
+.ending-actions .btn.ghost{background:transparent;color:var(--e-text);border-color:rgba(127,127,127,.45)}
+.ending-actions .btn.ghost:hover{border-color:var(--e-accent);color:var(--e-accent);background:transparent}
+
+body.e-return .ending-char{opacity:.08}
+body.e-return .ending-text{color:#2b251b}
+
+@media (max-width:640px){
+  .ending-wrap{padding:50px 20px 40px}
+  .ending-char{font-size:140px;right:-6px;top:30px}
+  .ending-text{font-size:14px}
+}

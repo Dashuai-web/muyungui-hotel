@@ -1,0 +1,194 @@
+/* 第二幕：外部平台通用壳 */
+body.site{
+  background:#dfe3e8;color:#222;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  padding:22px 16px 50px;
+}
+.browser{
+  max-width:1000px;margin:0 auto;background:#fff;
+  border:1px solid #c9d0d8;box-shadow:0 18px 50px rgba(20,30,40,.16);
+  overflow:hidden;
+}
+.browser-bar{
+  background:#eef1f4;border-bottom:1px solid #d6dce3;
+  padding:8px 12px;display:flex;align-items:center;gap:10px;
+}
+.browser-dots{display:flex;gap:4px}
+.browser-dots i{width:8px;height:8px;border-radius:50%;background:#c9d0d8;display:block}
+.browser-dots i:nth-child(1){background:#e07a6b}
+.browser-dots i:nth-child(2){background:#e0b45a}
+.browser-dots i:nth-child(3){background:#7fae86}
+.browser-url{
+  flex:1;background:#fff;border:1px solid #d6dce3;padding:4px 10px;
+  font-family:var(--mono);font-size:10px;color:#6b7784;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.browser-url b{color:#2f6f5e;font-weight:400}
+.browser-back{font-size:10.5px;color:#5b6875;white-space:nowrap}
+.browser-back:hover{color:#1a73e8}
+.platform{padding:0}
+
+/* 微博 */
+.wb-top{background:#ff8140;color:#fff;padding:0 24px;height:52px;display:flex;align-items:center;gap:24px}
+.wb-logo{font-size:20px;font-weight:700;letter-spacing:.06em}
+.wb-search{flex:1;max-width:280px;background:rgba(255,255,255,.2);border:0;padding:6px 10px;color:#fff;font-size:11px;outline:none}
+.wb-search::placeholder{color:rgba(255,255,255,.7)}
+.wb-user{margin-left:auto;font-size:11px;opacity:.9}
+.wb-body{padding:22px 24px 30px;background:#f7f8fa}
+.wb-profile{display:flex;gap:16px;align-items:center;background:#fff;padding:18px 20px;border:1px solid #e8ebee;margin-bottom:14px}
+.wb-avatar{
+  width:56px;height:56px;border-radius:50%;
+  background:linear-gradient(150deg,#3b4a52,#7d8b86);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:18px;font-family:var(--serif);
+}
+.wb-name{font-size:16px;font-weight:600}
+.wb-bio{font-size:11px;color:#8b96a3;line-height:1.7;margin-top:3px}
+.wb-stats{margin-left:auto;display:flex;gap:20px;font-size:10.5px;color:#8b96a3;text-align:center}
+.wb-stats b{display:block;font-size:14px;color:#2c3238}
+.wb-post{background:#fff;border:1px solid #e8ebee;padding:18px 20px;margin-bottom:12px}
+.wb-post-head{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.wb-post-avatar{width:30px;height:30px;border-radius:50%;background:#dfe5ea;color:#7f8b97;display:flex;align-items:center;justify-content:center;font-size:10px}
+.wb-post-name{font-size:12.5px;font-weight:600;color:#2f6f5e}
+.wb-post-time{font-size:10px;color:#9aa5b1;margin-left:auto;font-family:var(--mono)}
+.wb-post p{font-size:13px;line-height:2;color:#333}
+.wb-post .wb-pic{
+  margin-top:10px;height:150px;background:linear-gradient(160deg,#1b2429,#3f4f4b 55%,#8a968c);
+  position:relative;overflow:hidden;
+}
+.wb-post .wb-pic:after{content:"2018.10.19 / 19F";position:absolute;right:10px;bottom:8px;color:rgba(255,255,255,.7);font-family:var(--mono);font-size:9px;letter-spacing:.1em}
+.wb-post .wb-pic:before{content:"";position:absolute;left:48%;top:30%;width:18%;height:26%;background:#e7b65c;box-shadow:0 0 30px rgba(231,182,92,.5)}
+.wb-actions{display:flex;gap:22px;margin-top:10px;font-size:10.5px;color:#9aa5b1}
+.wb-comments{margin-top:10px;border-top:1px solid #f0f2f4;padding-top:8px;font-size:11px;color:#6b7784;line-height:1.9}
+.wb-comments b{color:#4a6b8a;font-weight:400}
+
+/* 小红书 */
+.xhs-top{height:54px;border-bottom:1px solid #eee;display:flex;align-items:center;padding:0 24px;gap:20px}
+.xhs-logo{color:#ff2442;font-size:20px;font-weight:700}
+.xhs-nav{display:flex;gap:18px;font-size:12px;color:#666}
+.xhs-body{max-width:760px;margin:0 auto;padding:24px 20px 40px}
+.xhs-note{background:#fff}
+.xhs-note h1{font-size:20px;line-height:1.5;font-weight:600;margin-bottom:12px}
+.xhs-author{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.xhs-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(150deg,#d9b38c,#8e6b4e);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px}
+.xhs-author b{font-size:12px;font-weight:500}
+.xhs-author span{font-size:10px;color:#999}
+.xhs-follow{margin-left:auto;font-size:10px;border:1px solid #ff2442;color:#ff2442;padding:3px 10px;border-radius:12px}
+.xhs-gallery{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0}
+.xhs-img{height:230px;position:relative;overflow:hidden;background:#222}
+.xhs-img span{position:absolute;left:8px;bottom:6px;color:rgba(255,255,255,.75);font-size:9px;letter-spacing:.1em;z-index:2}
+.xhs-img.i1{background:linear-gradient(160deg,#3a4448,#6f7a76 60%,#b5bdb2)}
+.xhs-img.i1:before{content:"";position:absolute;left:30%;top:20%;width:40%;height:55%;border:1px solid rgba(255,255,255,.4);background:repeating-linear-gradient(180deg,transparent 0 14%,rgba(255,255,255,.25) 14% 15%)}
+.xhs-img.i2{background:linear-gradient(170deg,#1a2023,#2e3a3e)}
+.xhs-img.i2:before{content:"";position:absolute;left:22%;top:26%;width:56%;height:34%;background:#e7b65c;opacity:.5;box-shadow:0 0 40px rgba(231,182,92,.4)}
+.xhs-text{font-size:13px;line-height:2.05;color:#333;white-space:pre-line}
+.xhs-tags{margin-top:12px;font-size:11px;color:#3a6ea5}
+.xhs-comments{margin-top:18px;border-top:1px solid #f0f0f0;padding-top:14px}
+.xhs-comments h3{font-size:12px;color:#666;font-weight:500;margin-bottom:10px}
+.xhs-comment{display:flex;gap:8px;margin-bottom:10px;font-size:11.5px;line-height:1.8;color:#444}
+.xhs-comment .c-avatar{width:24px;height:24px;border-radius:50%;background:#eee;flex:none}
+.xhs-comment b{color:#3a6ea5;font-weight:400}
+
+/* 招聘 */
+.job-top{background:#2f6f5e;color:#fff;height:54px;display:flex;align-items:center;padding:0 24px;gap:20px}
+.job-logo{font-size:18px;font-weight:700;letter-spacing:.08em}
+.job-nav{font-size:11px;opacity:.85;display:flex;gap:16px}
+.job-body{max-width:860px;margin:24px auto;padding:0 20px 40px}
+.job-card{background:#fff;border:1px solid #e3e8e6;padding:26px 28px}
+.job-title{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.job-title h1{font-size:23px;font-weight:600}
+.job-salary{color:#d9480f;font-size:20px;font-weight:600}
+.job-salary small{font-size:11px;font-weight:400;color:#888}
+.job-meta{display:flex;gap:18px;font-size:11.5px;color:#7a857f;margin:12px 0 18px;flex-wrap:wrap}
+.job-section{margin-top:20px;padding-top:16px;border-top:1px solid #eef1ef}
+.job-section h2{font-size:13px;font-weight:600;margin-bottom:8px;color:#2f3a35}
+.job-section p,.job-section li{font-size:12.5px;line-height:2;color:#4d5752}
+.job-section ul{padding-left:18px}
+.job-contact{margin-top:20px;background:#f6f8f7;border:1px dashed #cfd8d3;padding:14px 16px;font-size:12px;line-height:2;color:#4d5752}
+.job-status{font-size:10px;color:#888;margin-top:14px;letter-spacing:.04em}
+.job-status b{color:#d9480f;font-weight:400}
+
+/* 工商 */
+.reg-top{background:#1f3f6e;color:#fff;height:54px;display:flex;align-items:center;padding:0 24px;gap:12px}
+.reg-top b{font-size:15px;letter-spacing:.1em;font-weight:500}
+.reg-top span{font-size:9px;opacity:.7;letter-spacing:.14em}
+.reg-body{max-width:900px;margin:24px auto;padding:0 20px 40px}
+.reg-card{background:#fff;border:1px solid #dfe5ec;padding:26px 30px}
+.reg-name{font-size:22px;font-weight:600;letter-spacing:.04em}
+.reg-status{display:inline-block;margin-left:10px;font-size:10px;color:#b3261e;border:1px solid rgba(179,38,30,.35);padding:2px 7px;vertical-align:3px}
+.reg-table{width:100%;border-collapse:collapse;margin-top:18px;font-size:12px}
+.reg-table th{width:150px;text-align:left;color:#7a8794;font-weight:400;padding:10px 0;border-bottom:1px solid #eef1f5;vertical-align:top}
+.reg-table td{padding:10px 0;border-bottom:1px solid #eef1f5;color:#2b333b;line-height:1.8}
+.reg-alert{margin-top:18px;padding:12px 14px;background:#fff8f0;border-left:3px solid #d9480f;font-size:11.5px;line-height:1.9;color:#6b4a32}
+.reg-sub{margin-top:22px}
+.reg-sub h2{font-size:14px;font-weight:600;margin-bottom:8px}
+.reg-sub p{font-size:12px;line-height:1.9;color:#4a5560}
+
+/* 快照 */
+.snap{background:#f3ecd9;font-family:"Songti SC","Noto Serif SC","STSong",serif;color:#2b251b}
+.snap .browser{border-color:#a99773}
+.snap .browser-bar{background:#e6dcc2;border-color:#c9b58c}
+.snap .browser-url{background:#f7f1e1;border-color:#c9b58c;color:#6b5b3d}
+.snap-top{background:#3d3426;color:#efe3c8;padding:16px 26px;display:flex;align-items:baseline;gap:18px}
+.snap-top b{font-size:22px;letter-spacing:.18em;font-weight:400}
+.snap-top span{font-size:9px;letter-spacing:.24em;opacity:.65}
+.snap-nav{background:#5a4a33;color:#e8dcc2;padding:8px 26px;font-size:10px;letter-spacing:.18em;display:flex;gap:22px}
+.snap-body{max-width:780px;margin:0 auto;padding:30px 26px 40px}
+.snap-hero{border:1px solid #c9b58c;background:linear-gradient(160deg,#2f3a34,#6b7569);height:170px;position:relative;margin-bottom:22px}
+.snap-hero:before{content:"云 岭 之 巅";position:absolute;left:24px;bottom:18px;color:#f3ecd9;font-size:22px;letter-spacing:.3em}
+.snap-body h1{font-size:24px;font-weight:400;letter-spacing:.12em;margin-bottom:6px}
+.snap-body h2{font-size:16px;font-weight:400;letter-spacing:.1em;margin:24px 0 10px;border-bottom:1px solid #c9b58c;padding-bottom:6px}
+.snap-body p{font-size:13px;line-height:2;color:#4a3f2f}
+.snap-list{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.snap-list th,.snap-list td{text-align:left;padding:7px 8px;border-bottom:1px dotted #c9b58c}
+.snap-list th{color:#7a6a4f;font-weight:400;font-size:10px;letter-spacing:.1em}
+.snap-note{margin-top:16px;font-size:11px;color:#7a6a4f;line-height:1.9;border-left:2px solid #a99773;padding-left:10px}
+.snap-mono{font-family:var(--mono);font-size:10px;color:#7a6a4f}
+
+/* 地图 */
+.map-top{background:#2f6f5e;color:#fff;height:54px;display:flex;align-items:center;padding:0 24px;gap:16px}
+.map-top b{font-size:16px;letter-spacing:.1em}
+.map-top span{font-size:10px;opacity:.8}
+.map-body{display:grid;grid-template-columns:1fr 280px;min-height:440px}
+.map-canvas{
+  position:relative;background:
+    linear-gradient(120deg,rgba(47,111,94,.08),transparent),
+    #eef1e8;overflow:hidden;
+}
+.map-road{position:absolute;background:#fff;box-shadow:0 0 0 1px #d9ded2}
+.map-road.r1{left:-10%;top:46%;width:120%;height:14px;transform:rotate(-8deg)}
+.map-road.r2{left:38%;top:-10%;width:10px;height:130%;transform:rotate(14deg)}
+.map-road.r3{left:-10%;top:70%;width:120%;height:7px;transform:rotate(4deg)}
+.map-pin{
+  position:absolute;left:52%;top:40%;transform:translate(-50%,-100%);
+  text-align:center;z-index:3;
+}
+.map-pin .pin{
+  width:26px;height:26px;border-radius:50% 50% 50% 0;background:#d9480f;
+  transform:rotate(-45deg);margin:0 auto;box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+.map-pin .pin:after{content:"";position:absolute;left:8px;top:8px;width:10px;height:10px;border-radius:50%;background:#fff}
+.map-pin b{display:block;margin-top:8px;font-size:12px;background:#fff;padding:3px 8px;border:1px solid #d9ded2;white-space:nowrap}
+.map-side{background:#fff;border-left:1px solid #e0e6dc;padding:20px}
+.map-side h1{font-size:17px;font-weight:600}
+.map-side .map-tag{font-size:10px;color:#b3261e;margin:4px 0 10px}
+.map-side p{font-size:11.5px;line-height:1.9;color:#5a665f;margin-bottom:10px}
+.map-photo{height:120px;background:linear-gradient(170deg,#12181c,#2c3a40);position:relative;margin:12px 0}
+.map-photo:before{content:"";position:absolute;left:58%;top:22%;width:12%;height:20%;background:#e7b65c;box-shadow:0 0 24px rgba(231,182,92,.5)}
+.map-photo:after{content:"2026-10-01 / 19F";position:absolute;right:7px;bottom:5px;color:rgba(255,255,255,.6);font-size:8px;font-family:var(--mono)}
+.map-comment{border-top:1px solid #eef1ef;padding:10px 0;font-size:11px;line-height:1.8;color:#4d5752}
+.map-comment b{display:block;color:#7a857f;font-weight:400;font-size:10px}
+
+@media (max-width:760px){
+  body.site{padding:0 0 30px}
+  .browser{border:0;box-shadow:none}
+  .browser-bar{border-radius:0}
+  .wb-body,.wb-top,.xhs-body,.job-body,.reg-body,.map-body{padding-left:14px;padding-right:14px}
+  .map-body{grid-template-columns:1fr}
+  .map-canvas{height:320px}
+  .map-side{border-left:0;border-top:1px solid #e0e6dc}
+  .xhs-gallery{grid-template-columns:1fr}
+  .xhs-img{height:220px}
+  .wb-profile{flex-wrap:wrap}
+  .wb-stats{margin-left:0;width:100%;justify-content:space-between}
+  .job-card,.reg-card{padding:20px 16px}
+}

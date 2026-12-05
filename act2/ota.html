@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>暮云归酒店 · 行程</title>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/ota.css">
+</head>
+<body class="ota">
+
+<header class="ota-top">
+  <div class="ota-top-inner">
+    <a class="ota-logo" href="ota.html">行程<span>· 酒店</span></a>
+    <nav class="ota-nav">
+      <a class="on" href="ota.html">酒店</a>
+      <a href="map.html">地图</a>
+      <a href="jobs.html">招聘</a>
+    </nav>
+    <div class="ota-user">我的订单　|　客服</div>
+  </div>
+</header>
+
+<div class="crumb-bar">
+  <div class="ota-inner crumb">
+    <a href="ota.html">云岭</a> / <a href="ota.html">云岭镇</a> / <span>暮云归酒店</span>
+    <a class="back-hub" href="../hub.html">← 返回盘点工作台</a>
+  </div>
+</div>
+
+<main class="ota-inner">
+
+  <section class="hotel-card">
+    <div class="gallery">
+      <div class="photo p1"><span>云岭 · 雾季</span></div>
+      <div class="photo p2"><span>大堂 · 9F</span></div>
+      <div class="photo p3"><span>客房 · 1808</span></div>
+      <div class="photo p4"><span>夜景 · 19F</span></div>
+    </div>
+
+    <div class="hotel-info">
+      <div class="hotel-title-row">
+        <h1>暮云归酒店</h1>
+        <span class="stars">★★★★</span>
+        <span class="closed-tag">暂停营业</span>
+      </div>
+      <p class="hotel-addr">云岭镇云岭路 1 号 · 距云岭观景台 2.4 公里</p>
+      <div class="score-row">
+        <div class="score">4.9<small>/5</small></div>
+        <div class="score-meta"><b>极好</b><span>7 条评价</span></div>
+        <div class="score-tags"><span>位置 5.0</span><span>服务 4.9</span><span>卫生 4.9</span></div>
+      </div>
+      <p class="hotel-desc">酒店位于云岭山脊，主楼十八层，大堂设于九层。1998 年开业，2018 年 10 月起暂停营业。客房均带山景窗，十九楼为设备夹层，不对外开放。</p>
+      <div class="hotel-facilities"><span>免费停车</span><span>山景房</span><span>餐厅</span><span>会议室</span><span>电梯</span></div>
+    </div>
+
+    <aside class="booking">
+      <div class="price"><small>¥</small>0<em>/晚</em></div>
+      <p class="booking-note">该酒店已暂停营业，暂不接受预订。</p>
+      <button class="book-btn" type="button" disabled>暂停预订</button>
+      <p class="booking-sub">商家资质：已认证 · 2024 年年审通过</p>
+      <a class="merchant-link" href="registry.html">查看企业信息 →</a>
+    </aside>
+  </section>
+
+  <div class="ota-layout">
+    <section class="reviews">
+      <div class="reviews-head">
+        <h2>住客评价</h2>
+        <div class="reviews-score"><b>4.9</b><span>共 7 条</span></div>
+      </div>
+
+      <div class="review-tools">
+        <input id="review-search" type="text" placeholder="搜索评价关键词，或输入日期（如 1019）" autocomplete="off">
+        <button id="btn-search" type="button">筛选</button>
+        <button id="btn-clear" type="button" class="clear-btn">清除</button>
+        <span class="read-count" id="read-count">已读 0 / 7</span>
+      </div>
+
+      <div id="review-list" class="review-list"></div>
+      <p class="empty-tip hide" id="empty-tip">没有找到符合条件的评价。</p>
+    </section>
+
+    <aside class="assets">
+      <div class="assets-head">
+        <h3>线上资产清单</h3>
+        <span class="tiny muted">B / 6</span>
+      </div>
+      <p class="assets-desc">盘点范围：域名、OTA 店铺、社媒账号、招聘、工商、快照、地图。</p>
+      <div class="asset-list" id="asset-list"></div>
+      <div class="assets-note">
+        <p><b>提示：</b>七条评价的发布日期都是每年 10 月 19 日。商家回复的时间却在 2024 年之后。</p>
+      </div>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="ota-foot">行程 · 云岭 · 本页面为资产盘点用途的存档副本</footer>
+<div class="toast" id="toast"></div>
+
+<script src="../js/data.js"></script>
+<script src="../js/sites.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/bridge.js"></script>
+<script src="../js/ota.js"></script>
+</body>
+</html>

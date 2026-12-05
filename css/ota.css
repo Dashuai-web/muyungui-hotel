@@ -1,0 +1,156 @@
+/* 第二幕：OTA 平台 */
+body.ota{
+  background:#f3f5f8;color:#202124;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+}
+.ota ::selection{background:rgba(26,115,232,.18)}
+.ota-top{background:#fff;border-bottom:1px solid #e3e7ec;position:sticky;top:0;z-index:30}
+.ota-top-inner{max-width:1180px;margin:0 auto;padding:0 24px;height:58px;display:flex;align-items:center;gap:34px}
+.ota-logo{font-size:21px;font-weight:700;color:#1a73e8;letter-spacing:.02em}
+.ota-logo span{font-size:11px;font-weight:400;color:#8a94a3;margin-left:4px;letter-spacing:.1em}
+.ota-nav{display:flex;gap:22px;font-size:13px;color:#5f6368}
+.ota-nav a{padding:18px 2px;border-bottom:2px solid transparent}
+.ota-nav a.on{color:#1a73e8;border-bottom-color:#1a73e8;font-weight:600}
+.ota-user{margin-left:auto;font-size:12px;color:#8a94a3}
+
+.crumb-bar{background:#fff;border-bottom:1px solid #eef1f5}
+.crumb{height:44px;display:flex;align-items:center;gap:6px;font-size:12px;color:#8a94a3}
+.crumb a{color:#5f6368}
+.crumb .back-hub{margin-left:auto;color:#1a73e8;font-size:12px}
+
+.ota-inner{max-width:1180px;margin:0 auto;padding:0 24px}
+main.ota-inner{padding-top:18px;padding-bottom:60px}
+
+.hotel-card{
+  display:grid;grid-template-columns:380px minmax(0,1fr) 232px;gap:22px;
+  background:#fff;border:1px solid #e6e9ee;padding:16px;
+}
+.gallery{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px;height:256px}
+.photo{position:relative;overflow:hidden}
+.photo span{
+  position:absolute;left:8px;bottom:6px;color:rgba(255,255,255,.85);
+  font-size:9px;letter-spacing:.12em;text-shadow:0 1px 4px rgba(0,0,0,.4);z-index:2;
+}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.35))}
+.p1{background:linear-gradient(155deg,#25333a 0%,#52645f 45%,#9aa79a 78%,#cdd5c8 100%)}
+.p1:before{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:46%;background:radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.32),transparent 65%)}
+.p2{background:linear-gradient(150deg,#4a3826,#7c6140 55%,#b79a6f)}
+.p2:before{content:"";position:absolute;left:22%;top:18%;width:56%;height:38%;background:linear-gradient(180deg,#f0d9a8,#b98f4d);opacity:.7}
+.p3{background:linear-gradient(160deg,#8d7c66,#c2b39c 60%,#e6ddcd)}
+.p3:before{content:"";position:absolute;left:12%;bottom:14%;width:76%;height:40%;background:#f5efe3;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.p4{background:linear-gradient(170deg,#0e1418,#1c262c 60%,#2c3a40)}
+.p4:before{content:"";position:absolute;left:30%;top:26%;width:34%;height:34%;background:#e7b65c;box-shadow:0 0 26px rgba(231,182,92,.55);opacity:.85}
+
+.hotel-info{padding:2px 4px;min-width:0}
+.hotel-title-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hotel-title-row h1{font-family:var(--serif);font-size:25px;font-weight:500;letter-spacing:.04em}
+.stars{color:#f5a623;font-size:12px;letter-spacing:1px}
+.closed-tag{font-size:10px;color:#b3261e;border:1px solid rgba(179,38,30,.35);background:rgba(179,38,30,.05);padding:2px 6px}
+.hotel-addr{font-size:12px;color:#8a94a3;margin:7px 0 12px}
+.score-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 0;border-top:1px solid #f0f2f5;border-bottom:1px solid #f0f2f5}
+.score{font-size:30px;font-weight:700;color:#1a73e8;line-height:1}
+.score small{font-size:12px;font-weight:400;color:#8a94a3;margin-left:2px}
+.score-meta{display:flex;flex-direction:column;font-size:11px;color:#8a94a3}
+.score-meta b{color:#202124;font-size:13px;font-weight:600}
+.score-tags{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.score-tags span{font-size:10px;color:#5f6368;background:#f5f7fa;padding:3px 7px}
+.hotel-desc{font-size:12.5px;line-height:1.9;color:#5f6368;margin:12px 0}
+.hotel-facilities{display:flex;gap:6px;flex-wrap:wrap}
+.hotel-facilities span{font-size:10px;color:#1a73e8;background:#eaf2fe;padding:3px 8px}
+
+.booking{border-left:1px solid #eef1f5;padding:8px 0 8px 18px;display:flex;flex-direction:column}
+.price{font-size:34px;font-weight:700;color:#202124;line-height:1}
+.price small{font-size:15px;font-weight:500;margin-right:2px}
+.price em{font-size:12px;font-style:normal;color:#8a94a3;font-weight:400}
+.booking-note{font-size:11.5px;color:#b3261e;line-height:1.7;margin:10px 0}
+.book-btn{width:100%;padding:10px;background:#b9c3cf;color:#fff;border:0;font-size:13px;cursor:not-allowed}
+.booking-sub{font-size:10px;color:#8a94a3;margin-top:10px;line-height:1.7}
+.merchant-link{font-size:11px;color:#1a73e8;margin-top:6px}
+
+.ota-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;margin-top:22px;align-items:start}
+.reviews{background:#fff;border:1px solid #e6e9ee;padding:24px 26px 28px}
+.reviews-head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #eef1f5;padding-bottom:14px}
+.reviews-head h2{font-size:18px;font-weight:600}
+.reviews-score{display:flex;align-items:baseline;gap:7px}
+.reviews-score b{font-size:22px;color:#1a73e8}
+.reviews-score span{font-size:11px;color:#8a94a3}
+
+.review-tools{display:flex;gap:8px;align-items:center;margin:16px 0 6px;flex-wrap:wrap}
+.review-tools input{
+  flex:1;min-width:200px;padding:9px 11px;border:1px solid #dfe3e8;font-size:12px;outline:none;background:#fafbfc;
+}
+.review-tools input:focus{border-color:#1a73e8;background:#fff}
+.review-tools button{
+  padding:9px 15px;border:1px solid #1a73e8;background:#1a73e8;color:#fff;font-size:12px;cursor:pointer;
+}
+.review-tools .clear-btn{background:#fff;color:#5f6368;border-color:#dfe3e8}
+.read-count{margin-left:auto;font-size:10.5px;color:#8a94a3;font-family:var(--mono)}
+
+.review{border-bottom:1px solid #eef1f5;padding:18px 0 16px}
+.review:last-child{border-bottom:0}
+.review-top{display:flex;align-items:center;gap:10px}
+.avatar{
+  width:32px;height:32px;border-radius:50%;background:#e8edf4;color:#8a94a3;
+  display:flex;align-items:center;justify-content:center;font-size:11px;flex:none;
+}
+.review-who{display:flex;flex-direction:column;line-height:1.4}
+.review-who b{font-size:12.5px;font-weight:500;color:#202124}
+.review-who span{font-size:10px;color:#8a94a3}
+.review-date{margin-left:auto;font-size:10.5px;color:#8a94a3;font-family:var(--mono)}
+.review-stars{color:#f5a623;font-size:11px;letter-spacing:1px;margin:8px 0 2px}
+.review h3{font-size:13.5px;font-weight:600;margin:4px 0 5px}
+.review p{font-size:12.5px;line-height:2;color:#3c4043}
+.review .reply{
+  margin-top:10px;background:#f7f9fb;border-left:2px solid #dfe3e8;padding:9px 12px;
+  font-size:11.5px;color:#5f6368;line-height:1.8;display:none;
+}
+.review.open .reply{display:block}
+.review .reply b{color:#202124;font-weight:500}
+.reply-toggle{
+  margin-top:8px;background:none;border:0;color:#1a73e8;font-size:11px;cursor:pointer;padding:0;
+}
+.review.read{background:linear-gradient(90deg,rgba(26,115,232,.025),transparent 60%)}
+.review.read .review-who b:after{content:" · 已读";font-size:9px;color:#1a73e8;font-weight:400}
+.review.hidden-review{border:1px solid rgba(179,38,30,.28);background:rgba(179,38,30,.03);padding:16px;margin:14px 0}
+.review.hidden-review .review-who b{color:#b3261e}
+.review.hidden-review .review-who b:after{content:""}
+.folded-tag{font-size:9px;color:#b3261e;border:1px solid rgba(179,38,30,.4);padding:1px 5px;margin-left:6px}
+
+.assets{position:sticky;top:78px;background:#fff;border:1px solid #e6e9ee;padding:20px}
+.assets-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #eef1f5;padding-bottom:10px}
+.assets-head h3{font-size:14px;font-weight:600}
+.assets-desc{font-size:10.5px;color:#8a94a3;line-height:1.8;margin:10px 0 12px}
+.asset-list{display:grid;gap:1px;background:#eef1f5;border:1px solid #eef1f5}
+.asset-list a{background:#fff;padding:10px 11px;display:block;transition:.14s}
+.asset-list a:hover{background:#f7faff}
+.asset-list a b{display:block;font-size:12px;font-weight:500;color:#202124}
+.asset-list a span{display:block;font-size:10px;color:#8a94a3;line-height:1.6;margin-top:2px}
+.asset-list a i{font-style:normal;font-size:9px;color:#1a73e8;float:right}
+.assets-note{margin-top:14px;padding-top:12px;border-top:1px dashed #e3e7ec;font-size:10.5px;color:#8a94a3;line-height:1.9}
+.assets-note b{color:#5f6368;font-weight:500}
+
+.ota-foot{text-align:center;padding:0 0 40px;font-size:10px;color:#a7b0bb;letter-spacing:.14em}
+
+@media (max-width:1020px){
+  .hotel-card{grid-template-columns:320px 1fr}
+  .booking{grid-column:1 / -1;border-left:0;border-top:1px solid #eef1f5;padding:14px 0 0;flex-direction:row;align-items:center;gap:20px;flex-wrap:wrap}
+  .booking .book-btn{width:auto;padding:9px 20px}
+  .ota-layout{grid-template-columns:1fr}
+  .assets{position:static}
+}
+@media (max-width:680px){
+  .ota-top-inner{gap:16px;padding:0 16px}
+  .ota-nav{display:none}
+  .ota-inner{padding:0 14px;min-width:0;max-width:100%}
+  .hotel-card{grid-template-columns:1fr;padding:12px;min-width:0}
+  .hotel-info{min-width:0}
+  .gallery{height:210px}
+  .score-row{min-width:0}
+  .score-tags{margin-left:0}
+  .reviews{padding:18px 16px;min-width:0}
+  .review-tools{min-width:0}
+  .review-tools input{min-width:0;flex:1 1 100%}
+  .review-tools .read-count{margin-left:0}
+  .assets{min-width:0}
+  .read-count{margin-left:0}
+}

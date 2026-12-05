@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>盘点工作台 · 暮云归酒店</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hub.css">
+</head>
+<body class="paper">
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand"><span class="seal">盘</span>云岭资产 · 停业资产盘点</div>
+    <nav class="topnav">
+      <a href="index.html">委托邮件</a>
+      <a href="#notes">现场笔记</a>
+      <a href="report.html">盘点表</a>
+      <a href="https://muyunguihotel.top/" data-site="official" data-path="/">酒店官网 ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="hub wrap">
+
+  <section class="case-head">
+    <div>
+      <div class="kicker">CASE YJ-1019 · MUYUNGUI HOTEL</div>
+      <h1 class="display">暮云归酒店</h1>
+      <p class="case-sub">停业资产盘点 · 云岭镇云岭路 1 号 · 建筑面积 6,400 ㎡ · 客房 96 间</p>
+    </div>
+    <div class="case-stamp">
+      <div class="stamp">盘点中</div>
+      <p class="mono">拍卖 2026-10-20 10:00</p>
+    </div>
+  </section>
+
+  <div class="case-bar">
+    <div><span>工单</span><b class="mono">YJ-1019</b></div>
+    <div><span>盘点人</span><b id="hub-name">—</b></div>
+    <div><span>现场口令</span><b class="mono">已授权</b></div>
+    <div><span>剩余</span><b>7 天</b></div>
+  </div>
+
+  <div class="hub-grid">
+    <div class="hub-main">
+      <div class="section-title">
+        <h2 class="serif">盘点范围</h2>
+        <span class="tiny">三部分全部完成后，才能提交盘点表</span>
+      </div>
+
+      <a class="folder" href="https://muyunguihotel.top/staff/?from=workbench" data-site="official" data-path="/staff/?from=workbench" data-act="1">
+        <div class="folder-letter">A</div>
+        <div class="folder-body">
+          <div class="folder-top">
+            <h3>建筑与设备</h3>
+            <span class="tag" id="tag-1">未开始</span>
+          </div>
+          <p>电梯、楼层、机房、消防。现场巡检与设备日志。</p>
+          <p class="folder-domain">酒店内网 · 需要盘点授权 ↗</p>
+          <div class="folder-progress">
+            <div class="progress"><i id="bar-1" style="width:0%"></i></div>
+            <span class="mono" id="cnt-1">0 / 4</span>
+          </div>
+        </div>
+        <div class="folder-art art-elevator" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </a>
+
+      <a class="folder" href="act2/ota.html" data-act="2">
+        <div class="folder-letter">B</div>
+        <div class="folder-body">
+          <div class="folder-top">
+            <h3>线上资产</h3>
+            <span class="tag" id="tag-2">未开始</span>
+          </div>
+          <p>域名、OTA 店铺、社媒账号、招聘与工商信息。</p>
+          <div class="folder-progress">
+            <div class="progress"><i id="bar-2" style="width:0%"></i></div>
+            <span class="mono" id="cnt-2">0 / 8</span>
+          </div>
+        </div>
+        <div class="folder-art art-web" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </div>
+      </a>
+
+      <a class="folder" href="https://muyunguihotel.top/staff/lostfound.html" data-site="official" data-path="/staff/lostfound.html" data-act="3">
+        <div class="folder-letter">C</div>
+        <div class="folder-body">
+          <div class="folder-top">
+            <h3>遗留物</h3>
+            <span class="tag" id="tag-3">未开始</span>
+          </div>
+          <p>失物招领柜、住客寄存、无人认领物品。</p>
+          <p class="folder-domain">酒店内网 · 需要盘点授权 ↗</p>
+          <div class="folder-progress">
+            <div class="progress"><i id="bar-3" style="width:0%"></i></div>
+            <span class="mono" id="cnt-3">0 / 7</span>
+          </div>
+        </div>
+        <div class="folder-art art-drawer" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </div>
+      </a>
+
+      <a class="report-link" href="report.html" id="report-link">
+        <div>
+          <div class="kicker">FINAL</div>
+          <h3 class="serif">盘点表</h3>
+          <p id="report-hint">三部分完成后解锁。届时填写层数、遗留物件数与当晚在店人数。</p>
+        </div>
+        <div class="report-state" id="report-state">未解锁</div>
+      </a>
+    </div>
+
+    <aside class="notes" id="notes">
+      <div class="notes-head">
+        <h2 class="serif">现场笔记</h2>
+        <span class="stamp small muted">手记</span>
+      </div>
+      <ul id="note-list" class="note-list"></ul>
+      <div class="notes-foot">
+        <p class="tiny">笔记只保存在本机浏览器。换设备不会同步。</p>
+        <details>
+          <summary class="tiny">清空本机进度</summary>
+          <p class="tiny muted">会删除姓名、巡检记录与归还记录，无法恢复。</p>
+          <button class="btn ghost sm" id="btn-reset" type="button">确认清空</button>
+        </details>
+      </div>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="foot">云岭资产清算事务所 · 处置二组 · 工单 YJ-1019</footer>
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/sites.js"></script>
+<script src="js/store.js"></script>
+<script src="js/bridge.js"></script>
+<script src="js/hub.js"></script>
+</body>
+</html>

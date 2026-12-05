@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>盘点表 · 暮云归酒店</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/report.css">
+</head>
+<body class="paper report-page">
+
+<header class="topbar">
+  <div class="inner">
+    <div class="brand"><span class="seal">表</span>停业资产盘点表</div>
+    <nav class="topnav">
+      <a href="hub.html">← 工作台</a>
+      <a href="index.html">委托邮件</a>
+    </nav>
+  </div>
+</header>
+
+<main class="report wrap-narrow">
+  <div class="report-kicker kicker">FORM YJ-1019 / FINAL INVENTORY</div>
+  <h1 class="display">暮云归酒店<br>停业资产盘点表</h1>
+
+  <div class="report-meta">
+    <div><span>工单</span><b class="mono">YJ-1019</b></div>
+    <div><span>盘点人</span><b id="rep-name">—</b></div>
+    <div><span>提交截止</span><b>2026-10-19 24:00</b></div>
+    <div><span>状态</span><b id="rep-state">填写中</b></div>
+  </div>
+
+  <div class="locked-panel hide" id="locked-panel">
+    <div class="stamp">未完成</div>
+    <h2 class="serif">盘点尚未完成</h2>
+    <p>盘点表要等三部分都完成才能提交。还差：</p>
+    <ul id="missing-list"></ul>
+    <a class="btn" href="hub.html">返回工作台</a>
+  </div>
+
+  <form id="report-form" class="report-form hide" autocomplete="off">
+    <p class="form-intro">请根据现场巡检、线上资产与遗留物记录填写。三个数字必须与档案一致。系统只校验一次，提交后不可修改。</p>
+
+    <section class="form-block">
+      <div class="form-no">01</div>
+      <div class="form-body">
+        <label class="form-label" for="inp-layers">建筑层数</label>
+        <p class="form-hint">平面图上写着 18 层。电梯面板上多一个没有标注的按钮。</p>
+        <input class="num-input" id="inp-layers" type="number" inputmode="numeric" placeholder="__" min="1" max="99">
+      </div>
+    </section>
+
+    <section class="form-block">
+      <div class="form-no">02</div>
+      <div class="form-body">
+        <label class="form-label" for="inp-objects">遗留物件数</label>
+        <p class="form-hint">失物招领柜里有几个抽屉？已归还的也算在册。</p>
+        <input class="num-input" id="inp-objects" type="number" inputmode="numeric" placeholder="__" min="1" max="99">
+      </div>
+    </section>
+
+    <section class="form-block">
+      <div class="form-no">03</div>
+      <div class="form-body">
+        <label class="form-label" for="inp-persons">当晚在店人数</label>
+        <p class="form-hint">2018 年 10 月 19 日，婚礼当晚，在店的全部人员。包括名单最后一行。</p>
+        <input class="num-input" id="inp-persons" type="number" inputmode="numeric" placeholder="__" min="1" max="99">
+      </div>
+    </section>
+
+    <label class="field note-field">
+      <span>备注（可选）</span>
+      <textarea id="inp-note" placeholder="需要说明的情况，例如：十九层为未登记夹层；业主仍居留；第七条评价为折叠评价。"></textarea>
+    </label>
+
+    <p class="form-err" id="form-err"></p>
+    <button class="btn oxblood submit-btn" type="submit">提交盘点表</button>
+  </form>
+
+  <section class="success hide" id="success">
+    <div class="success-stamp"><span class="stamp">核对通过</span></div>
+    <div class="numbers">
+      <div><b>19</b><span>层</span></div>
+      <div class="dot">·</div>
+      <div><b>7</b><span>件</span></div>
+      <div class="dot">·</div>
+      <div><b>8</b><span>人</span></div>
+    </div>
+    <h2 class="serif">数字对上了。</h2>
+    <p class="success-text">你把八个人都数了进去。现在，这份盘点表需要一个去向。</p>
+
+    <div class="ending-choices">
+      <button class="ending-choice" type="button" data-ending="close">
+        <b>结案提交</b>
+        <span>拍卖继续，酒店拆除。八个人正式入册，沈云归搬走。</span>
+      </button>
+      <button class="ending-choice" type="button" data-ending="archive">
+        <b>申请留档</b>
+        <span>以「未完成」暂缓拍卖。酒店保留，等待继续。</span>
+      </button>
+      <button class="ending-choice" type="button" data-ending="inherit">
+        <b>签署接管</b>
+        <span>成为新经营人。沈云归离开，你留下。</span>
+      </button>
+      <button class="ending-choice hidden-choice" type="button" data-ending="return">
+        <b>把房卡还给她</b>
+        <span>不申报，不拍卖。八个人的签到簿，放在前台。</span>
+      </button>
+    </div>
+
+    <p class="tiny muted" style="margin-top:18px">第四个选项不是申报。是把房卡还给她。</p>
+  </section>
+
+  <div class="report-foot">
+    <span>云岭资产清算事务所 · 处置二组</span>
+    <span class="mono">FORM YJ-1019 · 2026</span>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/sites.js"></script>
+<script src="js/store.js"></script>
+<script src="js/bridge.js"></script>
+<script src="js/report.js"></script>
+</body>
+</html>
